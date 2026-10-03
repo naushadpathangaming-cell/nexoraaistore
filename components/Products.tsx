@@ -46,7 +46,7 @@ const products = [
   },
   {
     title: "1000+ Hindi Fact Reels Bundle",
-    price: "₹149",
+    price: "₹99",
     oldPrice: "₹999",
     image: "/products/product7.jpg",
     slug: "hindi-fact",
