@@ -4,22 +4,22 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = "https://nexoraaistore.vercel.app";
 
   const products = [
-    "hulk",
-    "Ai Talking",
-    "kids",
-    "Ai Health Talking",
-    "Cartoon story",
-    "AI Skeleton",
-    "Hindi Fact",
-    "Cat Story",
-    "USA Luxury lifestyle",
-    "Ai Baby Dancing",
-    "All In One",
-    "Bike Raider",
-    "Korean Girls",
-    "Doraemon Reels",
-    "hot Model",
-  ];
+  "hulk",
+  "ai-talking-objects",
+  "kids",
+  "ai-health-talking",
+  "cartoon-story",
+  "ai-skeleton",
+  "hindi-fact",
+  "ai-cat-story",
+  "usa-luxury-lifestyle",
+  "ai-baby-dancing",
+  "all-in-one",
+  "bike-rider",
+  "korean-girls",
+  "doraemon-reels",
+  "ai-hot-model",
+];
 
   return [
     {
